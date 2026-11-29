@@ -7,7 +7,7 @@ class VandagTui < Formula
   url "https://github.com/nuan-grobbelaar/vandag.git",
       using:    :git,
       tag:      "v0.4.1",
-      revision: "52eec3a9214395ef540161c32f48d9fd50e858b3"
+      revision: "32e5449765e3dfc20949f741c8bfe14a49e3788c"
   license "MIT"
   head "https://github.com/nuan-grobbelaar/vandag.git", branch: "main"
 
