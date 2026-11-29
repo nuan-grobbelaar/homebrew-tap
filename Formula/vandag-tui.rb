@@ -6,8 +6,8 @@ class VandagTui < Formula
   # would not work here, because Homebrew downloads tarballs without credentials.
   url "https://github.com/nuan-grobbelaar/vandag.git",
       using:    :git,
-      tag:      "v0.4.4",
-      revision: "cec9752cf3025404ee9c0c23a4c5d9f1431a013c"
+      tag:      "v0.4.5",
+      revision: "fb3db48dbebd5fe5715151eead2bbffa8ab9012f"
   license "MIT"
   head "https://github.com/nuan-grobbelaar/vandag.git", branch: "main"
 
