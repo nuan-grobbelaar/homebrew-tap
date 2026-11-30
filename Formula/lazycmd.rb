@@ -3,8 +3,8 @@ class Lazycmd < Formula
   homepage "https://github.com/nuan-grobbelaar/lazycmd"
   url "https://github.com/nuan-grobbelaar/lazycmd.git",
       using:    :git,
-      tag:      "v0.6.2",
-      revision: "57877b9052ae3f082ebaebf78deb099505fcbe6a"
+      tag:      "v0.7.0",
+      revision: "beac94442f82de66d207ff31b552feb4da30c5a4"
   head "https://github.com/nuan-grobbelaar/lazycmd.git", branch: "main"
 
   depends_on "go" => :build
